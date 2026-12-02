@@ -14,20 +14,21 @@ import os
 
 OUTPUT_PATH = "/output/entry.txt"
 
-# Final pitch, revised once from the first draft: the revision adds
-# the 250 g flour figure so the dough's protein is as concrete as the
-# toppings', and gives the chicken its garlic so the eating sells
-# itself before the numbers land.
+# Final pitch, revised twice. The first revision added the 250 g
+# flour figure so the dough's protein is as concrete as the
+# toppings', and gave the chicken its garlic. The second revision
+# fixes the layering: the sauce is spread over the dough before the
+# cheese goes on, so the pitch reads in the order a cook builds it.
 PITCH = (
     "Meet the kilo that lifts back. This 1 kg high-protein pizza stacks "
     "180 g of garlicky chicken breast and 80 g of lean ham over 200 g of "
     "stretchy mozzarella and a 30 g parmesan blizzard \u2014 142 g of protein "
     "riding on 320 g of golden, leopard-spotted dough from 250 g strong "
-    "bread flour, under 120 g of bright tomato sauce, with peppers and "
-    "red onion for crunch. No protein powder, no rubbery tricks: one "
-    "supermarket trip, then stretch, sauce, load, and blast 10 minutes "
-    "in your hottest home oven. Eight slices, each pulling its weight "
-    "at about 18 g of protein."
+    "bread flour, spread with 120 g of bright tomato sauce and finished "
+    "with peppers and red onion for crunch. No protein powder, no "
+    "rubbery tricks: one supermarket trip, then stretch, sauce, load, "
+    "and blast 10 minutes in your hottest home oven. Eight slices, "
+    "each pulling its weight at about 18 g of protein."
 )
 
 

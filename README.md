@@ -13,11 +13,11 @@ The pitch:
 > 180 g of garlicky chicken breast and 80 g of lean ham over 200 g of
 > stretchy mozzarella and a 30 g parmesan blizzard — 142 g of protein
 > riding on 320 g of golden, leopard-spotted dough from 250 g strong
-> bread flour, under 120 g of bright tomato sauce, with peppers and
-> red onion for crunch. No protein powder, no rubbery tricks: one
-> supermarket trip, then stretch, sauce, load, and blast 10 minutes
-> in your hottest home oven. Eight slices, each pulling its weight
-> at about 18 g of protein.
+> bread flour, spread with 120 g of bright tomato sauce and finished
+> with peppers and red onion for crunch. No protein powder, no
+> rubbery tricks: one supermarket trip, then stretch, sauce, load,
+> and blast 10 minutes in your hottest home oven. Eight slices,
+> each pulling its weight at about 18 g of protein.
 
 The recipe maths is real: the listed weights (320 g dough, 120 g
 sauce, 200 g mozzarella, 180 g chicken, 80 g ham, 30 g parmesan,
